@@ -1,21 +1,253 @@
-body{
+@font-face {
+    font-family: "X";
+    src: url("Tipografía/X/Chirp\ Bold.woff") format("woff");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "X";
+    src: url("Tipografía/X/Chirp\ Heavy.woff") format("woff");
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "X";
+    src: url("Tipografía/X/Chirp\ Medium.woff") format("woff");
+    font-weight: 200;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "X";
+    src: url("Tipografía/X/Chirp\ Regular.woff") format("woff");
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+
+:root {
+    --color-whitegeneral: rgb(231, 233, 234);
+    --color-bordes: rgb(83, 100, 113);
+}
+body {
     background: black;
-    color: white;
+    color: var(--color-whitegeneral);
+    margin: 0;
+    font-family: 'X', -apple-system, Helvetica,Arial,sans-serif;
+    font-weight: 100;
 }
 
-.x{
-    width: 100%;
-    height: 100%;
+h1 {
+    font-size: 70px;
+    font-weight: 400;
+    display: block;
+    max-width: 600px;
+    margin-top: -30px;
 }
 
-.padre{
+span {
+    font-size: 36px;
+    font-weight: 400;
+}
+
+.x {
+    width: 99%;
+    height: 99%;
+    margin-bottom: 57px;
+}
+
+.padre {
     display: flex;
     flex-direction: row;
+    align-items: center;
+    min-height: 100vh;
+    gap: 20px;
+}
+
+.div-logo {
+    fill: rgb(231, 233, 234);
+    width: 30%;
+    height: 30%;
+    margin-right: 20px;
+    align-items: center;
+    padding: 3.6%;
+}
+
+.rojo {
+    fill: #EA4335;
+}
+
+.azul{
+    fill: #4285F4;
+}
+
+.amarillo {
+    fill: #FBBC05;
+}
+
+.verde {
+    fill: #34A853;
+}
+
+.g {
+    width: 18px;
+    height: 18px;
+}
+
+.div-google {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px;
+    border-radius: 40px;
+    background: white;
+    width: 46.5%;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.registrese {
+    font-size: 14px;
+    color: black;
+    text-decoration: none;
+}
+
+.divsvg-google,
+.divsvg-apple {
+    display: flex;
+    align-items: center;
     justify-content: center;
 }
 
-.div-logo{
-    width: 50px;
-    height: 50px;
-    margin-right: 20px;
+.div-apple {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px;
+    border-radius: 40px;
+    background: white;
+    width: 46.5%;
+    justify-content: center;
+    margin-top: 17px;
+}
+
+.a {
+    width: 20px;
+    height: 20px;
+}
+
+.div-creacuenta {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px;
+    border-radius: 40px;
+    background: var(--color-whitegeneral);
+    width: 46.5%;
+    justify-content: center;
+    margin-top: 10px;
+    margin-bottom: 15px;
+}
+.div-separador {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    max-width: 300px;
+    margin: 11px 0;
+}
+
+.div-separador::before,
+.div-separador::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background-color: rgb(47, 51, 54);
+}
+
+.separador {
+    margin: 0 10px;
+    font-size: 13px;
+    color: rgb(231, 233, 234);
+    white-space: nowrap;
+    font-size: 15px;
+    font-weight: 100;
+}
+
+.crea-cuenta {
+    font-size: 16px;
+    color: black;
+    text-decoration: none;
+}
+
+.div-terminoscondiciones {
+    width: 300px;
+    color: rgb(113, 118, 123);
+    font-weight: 100;
+    margin-bottom: 50px;
+    line-height: 0.8;
+}
+
+.div-terminoscondiciones span,
+.div-terminoscondiciones a{
+    font-size: 11px;
+    text-decoration: none;
+    font-weight: 100;
+}
+
+.div-terminoscondiciones a{
+    color: rgb(29, 155, 240);
+}
+
+h3 {
+    font-size: 17px;
+}
+
+.div-iniciosesion {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px;
+    border: 1px solid var(--color-bordes);
+    border-radius: 40px;
+    width: 46.5%;
+    justify-content: center;
+    margin-top: 10px;
+    margin-bottom: 15px;
+}
+
+.iniciar-sesion {
+    font-size: 15px;
+    text-decoration: none;
+    color: white;
+    font-weight: 300;
+}
+
+.div-grok {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 7px;
+    border: 1px solid var(--color-bordes);
+    border-radius: 40px;
+    width: 47.5%;
+    justify-content: center;
+    margin-top: 10px;
+    margin-bottom: 15px;
+}
+
+.grok {
+    font-size: 15px;
+    text-decoration: none;
+    color: white;
+}
+
+.gr {
+    width: 20px;
+    height: 20px;
+    fill: var(--color-whitegeneral);
 }
